@@ -1,0 +1,1846 @@
+{
+"about": {
+"model": "Systran/faster-whisper-tiny.en",
+"version": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+"library": "faster-whisper 1.2.1, ctranslate2 4.9.5",
+"device": "cpu",
+"precision": "float32"
+},
+"stored_on": "2026-12-25",
+"recordings": {
+"contact_routing_001": {
+"speaker": "speaker_5aae5afa4bc1",
+"errors": 5,
+"words": 96,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_002": {
+"speaker": "speaker_c21a1eb9eb73",
+"errors": 25,
+"words": 95,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_003": {
+"speaker": "speaker_f925674f1882",
+"errors": 20,
+"words": 121,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_004": {
+"speaker": "speaker_ffbad2fd282c",
+"errors": 22,
+"words": 97,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_005": {
+"speaker": "speaker_db78ed046bc0",
+"errors": 29,
+"words": 127,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_006": {
+"speaker": "speaker_d683497c0f6a",
+"errors": 25,
+"words": 160,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_007": {
+"speaker": "speaker_a402b4464f09",
+"errors": 9,
+"words": 90,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_008": {
+"speaker": "speaker_fc572633c04b",
+"errors": 19,
+"words": 94,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_009": {
+"speaker": "speaker_19f9e3c4cd9c",
+"errors": 9,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_010": {
+"speaker": "speaker_04be57e8a688",
+"errors": 14,
+"words": 110,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_011": {
+"speaker": "speaker_65fa286b46ed",
+"errors": 50,
+"words": 132,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_012": {
+"speaker": "speaker_2e79057a73c3",
+"errors": 33,
+"words": 150,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_013": {
+"speaker": "speaker_03260375abb6",
+"errors": 12,
+"words": 116,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_014": {
+"speaker": "speaker_5056e3babcb6",
+"errors": 31,
+"words": 115,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_015": {
+"speaker": "speaker_2f0ee315dd76",
+"errors": 54,
+"words": 124,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_016": {
+"speaker": "speaker_d99fb5cdf447",
+"errors": 49,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_017": {
+"speaker": "speaker_78f39ce8d6af",
+"errors": 17,
+"words": 130,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_018": {
+"speaker": "speaker_8fddcb4c80c6",
+"errors": 28,
+"words": 162,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_019": {
+"speaker": "speaker_2a9076bd210d",
+"errors": 28,
+"words": 118,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_020": {
+"speaker": "speaker_b3c12fb6c942",
+"errors": 24,
+"words": 118,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_021": {
+"speaker": "speaker_346ad977123b",
+"errors": 8,
+"words": 135,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_022": {
+"speaker": "speaker_346ad977123b",
+"errors": 19,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_023": {
+"speaker": "speaker_5d9875298ba3",
+"errors": 23,
+"words": 138,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_024": {
+"speaker": "speaker_d5236ff73943",
+"errors": 37,
+"words": 153,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_025": {
+"speaker": "speaker_d3413c9d2401",
+"errors": 27,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_026": {
+"speaker": "speaker_04be57e8a688",
+"errors": 31,
+"words": 130,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_027": {
+"speaker": "speaker_8fddcb4c80c6",
+"errors": 31,
+"words": 116,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_028": {
+"speaker": "speaker_44a4d7315604",
+"errors": 34,
+"words": 121,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_029": {
+"speaker": "speaker_bebd2ef4b5fa",
+"errors": 11,
+"words": 125,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_030": {
+"speaker": "speaker_78de30d3e6a7",
+"errors": 34,
+"words": 144,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_031": {
+"speaker": "speaker_b438acdce3d6",
+"errors": 30,
+"words": 109,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_032": {
+"speaker": "speaker_3e1f3bcafbbb",
+"errors": 30,
+"words": 115,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_033": {
+"speaker": "speaker_7a44466dc9c0",
+"errors": 17,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_034": {
+"speaker": "speaker_229f0da57b38",
+"errors": 29,
+"words": 124,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_035": {
+"speaker": "speaker_8c5701b66886",
+"errors": 32,
+"words": 146,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_036": {
+"speaker": "speaker_e79eec796a99",
+"errors": 24,
+"words": 157,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_037": {
+"speaker": "speaker_206005fef7ac",
+"errors": 22,
+"words": 101,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_038": {
+"speaker": "speaker_86c024cb142f",
+"errors": 25,
+"words": 126,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_039": {
+"speaker": "speaker_d5236ff73943",
+"errors": 27,
+"words": 125,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_040": {
+"speaker": "speaker_44a4d7315604",
+"errors": 19,
+"words": 114,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_041": {
+"speaker": "speaker_8fddcb4c80c6",
+"errors": 32,
+"words": 127,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_042": {
+"speaker": "speaker_5b46dc4e8e81",
+"errors": 19,
+"words": 164,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_043": {
+"speaker": "speaker_8cc431b0363f",
+"errors": 53,
+"words": 128,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_044": {
+"speaker": "speaker_51b50cdaaa2a",
+"errors": 16,
+"words": 116,
+"wrong": 0,
+"amounts": 0
+},
+"contact_routing_045": {
+"speaker": "speaker_ffbad2fd282c",
+"errors": 22,
+"words": 119,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_001": {
+"speaker": "speaker_d5236ff73943",
+"errors": 11,
+"words": 95,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_002": {
+"speaker": "speaker_4664ed2e5dff",
+"errors": 20,
+"words": 99,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_003": {
+"speaker": "speaker_b42148f542ba",
+"errors": 31,
+"words": 120,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_004": {
+"speaker": "speaker_2e79057a73c3",
+"errors": 20,
+"words": 90,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_005": {
+"speaker": "speaker_a69a50de5490",
+"errors": 72,
+"words": 128,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_006": {
+"speaker": "speaker_ff559f2433a4",
+"errors": 29,
+"words": 148,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_007": {
+"speaker": "speaker_c0702cbfa9a1",
+"errors": 20,
+"words": 89,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_008": {
+"speaker": "speaker_8bf7b28ec693",
+"errors": 10,
+"words": 97,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_009": {
+"speaker": "speaker_d9a7654b1442",
+"errors": 42,
+"words": 117,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_010": {
+"speaker": "speaker_72db97ce5c98",
+"errors": 8,
+"words": 82,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_011": {
+"speaker": "speaker_2e79057a73c3",
+"errors": 41,
+"words": 130,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_012": {
+"speaker": "speaker_78de30d3e6a7",
+"errors": 50,
+"words": 146,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_013": {
+"speaker": "speaker_7379f7171955",
+"errors": 8,
+"words": 99,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_014": {
+"speaker": "speaker_5b9de9ecb7d1",
+"errors": 18,
+"words": 99,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_015": {
+"speaker": "speaker_8fddcb4c80c6",
+"errors": 22,
+"words": 114,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_016": {
+"speaker": "speaker_1bbb699b0437",
+"errors": 36,
+"words": 103,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_017": {
+"speaker": "speaker_44a4d7315604",
+"errors": 26,
+"words": 114,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_018": {
+"speaker": "speaker_018fcb05aac2",
+"errors": 55,
+"words": 146,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_019": {
+"speaker": "speaker_84956546485c",
+"errors": 40,
+"words": 109,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_020": {
+"speaker": "speaker_6cfd7a5e9766",
+"errors": 16,
+"words": 108,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_021": {
+"speaker": "speaker_ffbad2fd282c",
+"errors": 41,
+"words": 120,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_022": {
+"speaker": "speaker_855cecd353de",
+"errors": 16,
+"words": 104,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_023": {
+"speaker": "speaker_fc572633c04b",
+"errors": 61,
+"words": 126,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_024": {
+"speaker": "speaker_b2cd04b80237",
+"errors": 34,
+"words": 141,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_025": {
+"speaker": "speaker_7a44466dc9c0",
+"errors": 26,
+"words": 107,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_026": {
+"speaker": "speaker_b42148f542ba",
+"errors": 41,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_027": {
+"speaker": "speaker_229f0da57b38",
+"errors": 25,
+"words": 118,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_028": {
+"speaker": "speaker_ba947b77c3e3",
+"errors": 38,
+"words": 102,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_029": {
+"speaker": "speaker_d683497c0f6a",
+"errors": 19,
+"words": 120,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_030": {
+"speaker": "speaker_5aae5afa4bc1",
+"errors": 31,
+"words": 143,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_031": {
+"speaker": "speaker_01c1ac475763",
+"errors": 27,
+"words": 99,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_032": {
+"speaker": "speaker_ab8964e479f9",
+"errors": 35,
+"words": 108,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_033": {
+"speaker": "speaker_8bf7b28ec693",
+"errors": 53,
+"words": 115,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_034": {
+"speaker": "speaker_a69a50de5490",
+"errors": 87,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_035": {
+"speaker": "speaker_ba947b77c3e3",
+"errors": 44,
+"words": 112,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_036": {
+"speaker": "speaker_8bf7b28ec693",
+"errors": 39,
+"words": 139,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_037": {
+"speaker": "speaker_7379f7171955",
+"errors": 25,
+"words": 103,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_038": {
+"speaker": "speaker_65fa286b46ed",
+"errors": 23,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_039": {
+"speaker": "speaker_e22c58f66472",
+"errors": 42,
+"words": 123,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_040": {
+"speaker": "speaker_3e1f3bcafbbb",
+"errors": 40,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_041": {
+"speaker": "speaker_b63d0c89b19a",
+"errors": 47,
+"words": 119,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_042": {
+"speaker": "speaker_494969636f43",
+"errors": 48,
+"words": 141,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_043": {
+"speaker": "speaker_84956546485c",
+"errors": 25,
+"words": 101,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_044": {
+"speaker": "speaker_d99fb5cdf447",
+"errors": 41,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_045": {
+"speaker": "speaker_fc572633c04b",
+"errors": 39,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_046": {
+"speaker": "speaker_346ad977123b",
+"errors": 22,
+"words": 103,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_047": {
+"speaker": "speaker_7379f7171955",
+"errors": 23,
+"words": 119,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_048": {
+"speaker": "speaker_1bbb699b0437",
+"errors": 62,
+"words": 145,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_049": {
+"speaker": "speaker_545697058905",
+"errors": 14,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_050": {
+"speaker": "speaker_8c2b183ad5cb",
+"errors": 20,
+"words": 109,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_051": {
+"speaker": "speaker_de44a309cf2c",
+"errors": 27,
+"words": 130,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_052": {
+"speaker": "speaker_346ad977123b",
+"errors": 27,
+"words": 95,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_053": {
+"speaker": "speaker_a43c1c6424a3",
+"errors": 52,
+"words": 125,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_054": {
+"speaker": "speaker_855cecd353de",
+"errors": 45,
+"words": 145,
+"wrong": 0,
+"amounts": 0
+},
+"technical_it_dev_055": {
+"speaker": "speaker_db78ed046bc0",
+"errors": 23,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_001": {
+"speaker": "speaker_1061b17cc01a",
+"errors": 16,
+"words": 109,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_002": {
+"speaker": "speaker_5d9875298ba3",
+"errors": 12,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_003": {
+"speaker": "speaker_43c3ae48a124",
+"errors": 26,
+"words": 124,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_004": {
+"speaker": "speaker_206005fef7ac",
+"errors": 35,
+"words": 101,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_005": {
+"speaker": "speaker_72db97ce5c98",
+"errors": 18,
+"words": 135,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_006": {
+"speaker": "speaker_5b9de9ecb7d1",
+"errors": 34,
+"words": 158,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_007": {
+"speaker": "speaker_b42148f542ba",
+"errors": 19,
+"words": 95,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_008": {
+"speaker": "speaker_e22c58f66472",
+"errors": 27,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_009": {
+"speaker": "speaker_b42148f542ba",
+"errors": 21,
+"words": 125,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_010": {
+"speaker": "speaker_8c5701b66886",
+"errors": 20,
+"words": 111,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_011": {
+"speaker": "speaker_855cecd353de",
+"errors": 22,
+"words": 120,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_012": {
+"speaker": "speaker_06005f6992be",
+"errors": 39,
+"words": 146,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_013": {
+"speaker": "speaker_01c1ac475763",
+"errors": 24,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_014": {
+"speaker": "speaker_9e53f0003fd0",
+"errors": 24,
+"words": 111,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_015": {
+"speaker": "speaker_ba947b77c3e3",
+"errors": 36,
+"words": 124,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_016": {
+"speaker": "speaker_19f9e3c4cd9c",
+"errors": 15,
+"words": 113,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_017": {
+"speaker": "speaker_03260375abb6",
+"errors": 19,
+"words": 111,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_018": {
+"speaker": "speaker_10394a64b0b0",
+"errors": 19,
+"words": 156,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_019": {
+"speaker": "speaker_d99fb5cdf447",
+"errors": 43,
+"words": 118,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_020": {
+"speaker": "speaker_44a4d7315604",
+"errors": 17,
+"words": 113,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_021": {
+"speaker": "speaker_7a44466dc9c0",
+"errors": 13,
+"words": 119,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_022": {
+"speaker": "speaker_e79eec796a99",
+"errors": 13,
+"words": 110,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_023": {
+"speaker": "speaker_04be57e8a688",
+"errors": 19,
+"words": 114,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_024": {
+"speaker": "speaker_bebd2ef4b5fa",
+"errors": 45,
+"words": 156,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_025": {
+"speaker": "speaker_4664ed2e5dff",
+"errors": 23,
+"words": 119,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_026": {
+"speaker": "speaker_f925674f1882",
+"errors": 29,
+"words": 118,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_027": {
+"speaker": "speaker_b3c12fb6c942",
+"errors": 34,
+"words": 120,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_028": {
+"speaker": "speaker_f925674f1882",
+"errors": 38,
+"words": 112,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_029": {
+"speaker": "speaker_7379f7171955",
+"errors": 18,
+"words": 110,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_030": {
+"speaker": "speaker_494969636f43",
+"errors": 23,
+"words": 151,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_031": {
+"speaker": "speaker_1bbb699b0437",
+"errors": 35,
+"words": 117,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_032": {
+"speaker": "speaker_65fa286b46ed",
+"errors": 31,
+"words": 119,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_033": {
+"speaker": "speaker_8cc431b0363f",
+"errors": 40,
+"words": 113,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_034": {
+"speaker": "speaker_d1a773c969cb",
+"errors": 17,
+"words": 97,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_035": {
+"speaker": "speaker_86c024cb142f",
+"errors": 1,
+"words": 109,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_036": {
+"speaker": "speaker_0126574a74dd",
+"errors": 30,
+"words": 134,
+"wrong": 0,
+"amounts": 2
+},
+"retail_logistics_order_037": {
+"speaker": "speaker_9e53f0003fd0",
+"errors": 19,
+"words": 115,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_038": {
+"speaker": "speaker_1bbb699b0437",
+"errors": 19,
+"words": 113,
+"wrong": 1,
+"amounts": 1
+},
+"retail_logistics_order_039": {
+"speaker": "speaker_2e79057a73c3",
+"errors": 9,
+"words": 109,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_040": {
+"speaker": "speaker_b438acdce3d6",
+"errors": 12,
+"words": 99,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_041": {
+"speaker": "speaker_66770ec8f3ed",
+"errors": 14,
+"words": 112,
+"wrong": 1,
+"amounts": 1
+},
+"retail_logistics_order_042": {
+"speaker": "speaker_5d9875298ba3",
+"errors": 19,
+"words": 144,
+"wrong": 0,
+"amounts": 2
+},
+"retail_logistics_order_043": {
+"speaker": "speaker_bebd2ef4b5fa",
+"errors": 9,
+"words": 108,
+"wrong": 0,
+"amounts": 0
+},
+"retail_logistics_order_044": {
+"speaker": "speaker_43c3ae48a124",
+"errors": 9,
+"words": 109,
+"wrong": 0,
+"amounts": 1
+},
+"retail_logistics_order_045": {
+"speaker": "speaker_03260375abb6",
+"errors": 6,
+"words": 115,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_001": {
+"speaker": "speaker_0a768e75c888",
+"errors": 13,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_002": {
+"speaker": "speaker_6cfd7a5e9766",
+"errors": 19,
+"words": 98,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_003": {
+"speaker": "speaker_0a768e75c888",
+"errors": 18,
+"words": 120,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_004": {
+"speaker": "speaker_66770ec8f3ed",
+"errors": 7,
+"words": 99,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_005": {
+"speaker": "speaker_39f67ad995ce",
+"errors": 12,
+"words": 126,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_006": {
+"speaker": "speaker_0126574a74dd",
+"errors": 16,
+"words": 140,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_007": {
+"speaker": "speaker_ba947b77c3e3",
+"errors": 24,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_008": {
+"speaker": "speaker_fc572633c04b",
+"errors": 8,
+"words": 107,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_009": {
+"speaker": "speaker_8c2b183ad5cb",
+"errors": 20,
+"words": 110,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_010": {
+"speaker": "speaker_ff559f2433a4",
+"errors": 11,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_011": {
+"speaker": "speaker_8cc431b0363f",
+"errors": 34,
+"words": 117,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_012": {
+"speaker": "speaker_b42148f542ba",
+"errors": 24,
+"words": 129,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_013": {
+"speaker": "speaker_9c6f93930e6d",
+"errors": 6,
+"words": 110,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_014": {
+"speaker": "speaker_8c2b183ad5cb",
+"errors": 25,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_015": {
+"speaker": "speaker_03260375abb6",
+"errors": 16,
+"words": 110,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_016": {
+"speaker": "speaker_ab8964e479f9",
+"errors": 26,
+"words": 101,
+"wrong": 0,
+"amounts": 0
+},
+"finance_billing_017": {
+"speaker": "speaker_b63d0c89b19a",
+"errors": 40,
+"words": 120,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_018": {
+"speaker": "speaker_70a0e14427eb",
+"errors": 32,
+"words": 129,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_019": {
+"speaker": "speaker_fc572633c04b",
+"errors": 9,
+"words": 92,
+"wrong": 0,
+"amounts": 3
+},
+"finance_billing_020": {
+"speaker": "speaker_a402b4464f09",
+"errors": 7,
+"words": 99,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_021": {
+"speaker": "speaker_0a768e75c888",
+"errors": 5,
+"words": 102,
+"wrong": 0,
+"amounts": 4
+},
+"finance_billing_022": {
+"speaker": "speaker_3e1f3bcafbbb",
+"errors": 6,
+"words": 96,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_023": {
+"speaker": "speaker_70a0e14427eb",
+"errors": 14,
+"words": 103,
+"wrong": 0,
+"amounts": 3
+},
+"finance_billing_024": {
+"speaker": "speaker_04be57e8a688",
+"errors": 15,
+"words": 129,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_025": {
+"speaker": "speaker_65fa286b46ed",
+"errors": 18,
+"words": 96,
+"wrong": 0,
+"amounts": 3
+},
+"finance_billing_026": {
+"speaker": "speaker_7a44466dc9c0",
+"errors": 11,
+"words": 103,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_027": {
+"speaker": "speaker_17bd4c22e326",
+"errors": 2,
+"words": 103,
+"wrong": 0,
+"amounts": 4
+},
+"finance_billing_028": {
+"speaker": "speaker_b438acdce3d6",
+"errors": 10,
+"words": 98,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_029": {
+"speaker": "speaker_01c1ac475763",
+"errors": 36,
+"words": 108,
+"wrong": 1,
+"amounts": 3
+},
+"finance_billing_030": {
+"speaker": "speaker_5d9875298ba3",
+"errors": 29,
+"words": 142,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_031": {
+"speaker": "speaker_0a768e75c888",
+"errors": 2,
+"words": 93,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_032": {
+"speaker": "speaker_b2cd04b80237",
+"errors": 10,
+"words": 97,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_033": {
+"speaker": "speaker_06005f6992be",
+"errors": 3,
+"words": 101,
+"wrong": 1,
+"amounts": 4
+},
+"finance_billing_034": {
+"speaker": "speaker_b3c12fb6c942",
+"errors": 12,
+"words": 98,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_035": {
+"speaker": "speaker_86c9af084612",
+"errors": 9,
+"words": 103,
+"wrong": 1,
+"amounts": 3
+},
+"finance_billing_036": {
+"speaker": "speaker_e883750c866d",
+"errors": 37,
+"words": 146,
+"wrong": 0,
+"amounts": 2
+},
+"finance_billing_037": {
+"speaker": "speaker_a69a50de5490",
+"errors": 48,
+"words": 103,
+"wrong": 2,
+"amounts": 2
+},
+"finance_billing_038": {
+"speaker": "speaker_9a7eba1ef1e9",
+"errors": 29,
+"words": 109,
+"wrong": 0,
+"amounts": 1
+},
+"finance_billing_039": {
+"speaker": "speaker_0bd2936aca6c",
+"errors": 1,
+"words": 109,
+"wrong": 0,
+"amounts": 4
+},
+"finance_billing_040": {
+"speaker": "speaker_5d9875298ba3",
+"errors": 4,
+"words": 102,
+"wrong": 1,
+"amounts": 2
+},
+"legal_insurance_government_001": {
+"speaker": "speaker_9a7eba1ef1e9",
+"errors": 17,
+"words": 89,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_002": {
+"speaker": "speaker_8cc431b0363f",
+"errors": 14,
+"words": 101,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_003": {
+"speaker": "speaker_6cfd7a5e9766",
+"errors": 12,
+"words": 108,
+"wrong": 0,
+"amounts": 2
+},
+"legal_insurance_government_004": {
+"speaker": "speaker_04be57e8a688",
+"errors": 7,
+"words": 89,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_005": {
+"speaker": "speaker_855cecd353de",
+"errors": 1,
+"words": 108,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_006": {
+"speaker": "speaker_51b50cdaaa2a",
+"errors": 11,
+"words": 130,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_007": {
+"speaker": "speaker_206005fef7ac",
+"errors": 26,
+"words": 107,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_008": {
+"speaker": "speaker_01c1ac475763",
+"errors": 28,
+"words": 96,
+"wrong": 1,
+"amounts": 1
+},
+"legal_insurance_government_009": {
+"speaker": "speaker_17bd4c22e326",
+"errors": 1,
+"words": 105,
+"wrong": 0,
+"amounts": 2
+},
+"legal_insurance_government_010": {
+"speaker": "speaker_43c3ae48a124",
+"errors": 5,
+"words": 98,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_011": {
+"speaker": "speaker_4664ed2e5dff",
+"errors": 3,
+"words": 106,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_012": {
+"speaker": "speaker_d5236ff73943",
+"errors": 15,
+"words": 129,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_013": {
+"speaker": "speaker_78de30d3e6a7",
+"errors": 15,
+"words": 101,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_014": {
+"speaker": "speaker_bebd2ef4b5fa",
+"errors": 3,
+"words": 94,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_015": {
+"speaker": "speaker_43c3ae48a124",
+"errors": 8,
+"words": 108,
+"wrong": 0,
+"amounts": 2
+},
+"legal_insurance_government_016": {
+"speaker": "speaker_a69a50de5490",
+"errors": 41,
+"words": 103,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_017": {
+"speaker": "speaker_0bd2936aca6c",
+"errors": 1,
+"words": 110,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_018": {
+"speaker": "speaker_2a9076bd210d",
+"errors": 79,
+"words": 133,
+"wrong": 1,
+"amounts": 1
+},
+"legal_insurance_government_019": {
+"speaker": "speaker_5aae5afa4bc1",
+"errors": 8,
+"words": 108,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_020": {
+"speaker": "speaker_0126574a74dd",
+"errors": 16,
+"words": 106,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_021": {
+"speaker": "speaker_8c5701b66886",
+"errors": 16,
+"words": 106,
+"wrong": 0,
+"amounts": 2
+},
+"legal_insurance_government_022": {
+"speaker": "speaker_346ad977123b",
+"errors": 3,
+"words": 110,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_023": {
+"speaker": "speaker_f925674f1882",
+"errors": 21,
+"words": 112,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_024": {
+"speaker": "speaker_6cfd7a5e9766",
+"errors": 12,
+"words": 142,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_025": {
+"speaker": "speaker_494969636f43",
+"errors": 8,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_026": {
+"speaker": "speaker_494969636f43",
+"errors": 6,
+"words": 101,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_027": {
+"speaker": "speaker_540f25d163fa",
+"errors": 111,
+"words": 107,
+"wrong": 1,
+"amounts": 2
+},
+"legal_insurance_government_028": {
+"speaker": "speaker_86c024cb142f",
+"errors": 18,
+"words": 102,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_029": {
+"speaker": "speaker_d683497c0f6a",
+"errors": 6,
+"words": 119,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_030": {
+"speaker": "speaker_c0702cbfa9a1",
+"errors": 25,
+"words": 138,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_031": {
+"speaker": "speaker_c0702cbfa9a1",
+"errors": 16,
+"words": 110,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_032": {
+"speaker": "speaker_7379f7171955",
+"errors": 4,
+"words": 101,
+"wrong": 0,
+"amounts": 1
+},
+"legal_insurance_government_033": {
+"speaker": "speaker_c0702cbfa9a1",
+"errors": 23,
+"words": 109,
+"wrong": 0,
+"amounts": 2
+},
+"legal_insurance_government_034": {
+"speaker": "speaker_ab8964e479f9",
+"errors": 14,
+"words": 97,
+"wrong": 0,
+"amounts": 0
+},
+"legal_insurance_government_035": {
+"speaker": "speaker_e79eec796a99",
+"errors": 7,
+"words": 106,
+"wrong": 0,
+"amounts": 1
+},
+"education_workplace_001": {
+"speaker": "speaker_8c2b183ad5cb",
+"errors": 40,
+"words": 91,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_002": {
+"speaker": "speaker_206005fef7ac",
+"errors": 23,
+"words": 94,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_003": {
+"speaker": "speaker_ba947b77c3e3",
+"errors": 24,
+"words": 116,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_004": {
+"speaker": "speaker_78de30d3e6a7",
+"errors": 35,
+"words": 85,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_005": {
+"speaker": "speaker_e22c58f66472",
+"errors": 27,
+"words": 122,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_006": {
+"speaker": "speaker_9c5f02c12efb",
+"errors": 52,
+"words": 135,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_007": {
+"speaker": "speaker_0bd2936aca6c",
+"errors": 13,
+"words": 101,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_008": {
+"speaker": "speaker_51b50cdaaa2a",
+"errors": 21,
+"words": 106,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_009": {
+"speaker": "speaker_ab8964e479f9",
+"errors": 37,
+"words": 108,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_010": {
+"speaker": "speaker_9c5f02c12efb",
+"errors": 6,
+"words": 95,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_011": {
+"speaker": "speaker_78de30d3e6a7",
+"errors": 34,
+"words": 117,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_012": {
+"speaker": "speaker_8fddcb4c80c6",
+"errors": 27,
+"words": 134,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_013": {
+"speaker": "speaker_b438acdce3d6",
+"errors": 7,
+"words": 97,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_014": {
+"speaker": "speaker_8c5701b66886",
+"errors": 24,
+"words": 104,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_015": {
+"speaker": "speaker_e79eec796a99",
+"errors": 14,
+"words": 112,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_016": {
+"speaker": "speaker_17bd4c22e326",
+"errors": 15,
+"words": 95,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_017": {
+"speaker": "speaker_0126574a74dd",
+"errors": 26,
+"words": 115,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_018": {
+"speaker": "speaker_206005fef7ac",
+"errors": 31,
+"words": 143,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_019": {
+"speaker": "speaker_17bd4c22e326",
+"errors": 19,
+"words": 100,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_020": {
+"speaker": "speaker_d683497c0f6a",
+"errors": 14,
+"words": 103,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_021": {
+"speaker": "speaker_70a0e14427eb",
+"errors": 31,
+"words": 111,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_022": {
+"speaker": "speaker_2e79057a73c3",
+"errors": 9,
+"words": 96,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_023": {
+"speaker": "speaker_4664ed2e5dff",
+"errors": 23,
+"words": 116,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_024": {
+"speaker": "speaker_db78ed046bc0",
+"errors": 37,
+"words": 144,
+"wrong": 0,
+"amounts": 0
+},
+"education_workplace_025": {
+"speaker": "speaker_19f9e3c4cd9c",
+"errors": 21,
+"words": 105,
+"wrong": 0,
+"amounts": 0
+},
+"dense_mixed_stress_001": {
+"speaker": "speaker_34458f3baa1b",
+"errors": 29,
+"words": 144,
+"wrong": 0,
+"amounts": 0
+},
+"dense_mixed_stress_002": {
+"speaker": "speaker_ffbad2fd282c",
+"errors": 30,
+"words": 147,
+"wrong": 0,
+"amounts": 1
+},
+"dense_mixed_stress_004": {
+"speaker": "speaker_d3413c9d2401",
+"errors": 21,
+"words": 138,
+"wrong": 0,
+"amounts": 2
+},
+"dense_mixed_stress_005": {
+"speaker": "speaker_01c1ac475763",
+"errors": 33,
+"words": 129,
+"wrong": 0,
+"amounts": 1
+},
+"dense_mixed_stress_006": {
+"speaker": "speaker_65fa286b46ed",
+"errors": 58,
+"words": 132,
+"wrong": 1,
+"amounts": 2
+},
+"dense_mixed_stress_007": {
+"speaker": "speaker_e22c58f66472",
+"errors": 16,
+"words": 144,
+"wrong": 0,
+"amounts": 0
+},
+"dense_mixed_stress_008": {
+"speaker": "speaker_8cc431b0363f",
+"errors": 75,
+"words": 135,
+"wrong": 1,
+"amounts": 1
+},
+"dense_mixed_stress_010": {
+"speaker": "speaker_19f9e3c4cd9c",
+"errors": 19,
+"words": 139,
+"wrong": 0,
+"amounts": 2
+},
+"dense_mixed_stress_011": {
+"speaker": "speaker_5aae5afa4bc1",
+"errors": 28,
+"words": 128,
+"wrong": 0,
+"amounts": 1
+},
+"dense_mixed_stress_012": {
+"speaker": "speaker_d5236ff73943",
+"errors": 9,
+"words": 130,
+"wrong": 0,
+"amounts": 2
+},
+"dense_mixed_stress_013": {
+"speaker": "speaker_19f9e3c4cd9c",
+"errors": 47,
+"words": 138,
+"wrong": 0,
+"amounts": 0
+},
+"dense_mixed_stress_014": {
+"speaker": "speaker_84956546485c",
+"errors": 10,
+"words": 140,
+"wrong": 0,
+"amounts": 1
+},
+"dense_mixed_stress_016": {
+"speaker": "speaker_04be57e8a688",
+"errors": 26,
+"words": 141,
+"wrong": 0,
+"amounts": 2
+},
+"dense_mixed_stress_017": {
+"speaker": "speaker_db78ed046bc0",
+"errors": 40,
+"words": 130,
+"wrong": 0,
+"amounts": 1
+},
+"dense_mixed_stress_018": {
+"speaker": "speaker_5b9de9ecb7d1",
+"errors": 14,
+"words": 139,
+"wrong": 0,
+"amounts": 2
+},
+"dense_mixed_stress_019": {
+"speaker": "speaker_fd9c2c265c89",
+"errors": 26,
+"words": 131,
+"wrong": 0,
+"amounts": 0
+},
+"dense_mixed_stress_020": {
+"speaker": "speaker_7a44466dc9c0",
+"errors": 26,
+"words": 135,
+"wrong": 0,
+"amounts": 1
+}
+}
+}

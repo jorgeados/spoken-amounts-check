@@ -1,0 +1,40 @@
+# What we expected, written before any transcript was scored. Frozen with the rules.
+#
+# The texts are the plan's, and all numbers in them are our estimates. When we wrote them, we knew the error totals
+# that VoiceCodeBench publishes (129 wrong of 4,092 readings in 22 systems) and the agreement figure of Voice Arena.
+# The plan has one more prediction, about step 2. It is not tested here.
+#
+# value  where the measured number stands in results.json
+# unit   how the page writes the number
+# above, from, to  what makes the prediction come true: more than, at least, at most
+
+[[prediction]]
+text = "More than half of the wrong money amounts still look right."
+value = "all.labels.money.silent_share"
+unit = "percent"
+above = 0.5
+
+[[prediction]]
+text = "A second system catches at least 85 of 100 silent errors, as the average over all pairs."
+value = "all.second_system.catch"
+unit = "percent"
+from = 0.85
+
+[[prediction]]
+text = "It costs 3 to 4 needless questions per 100 amounts."
+value = "all.second_system.needless_per_100"
+unit = "questions"
+from = 3.0
+to = 4.0
+
+[[prediction]]
+text = "It costs at least one needless question for each silent error that it catches."
+value = "all.second_system.price"
+unit = "questions"
+from = 1.0
+
+[[prediction]]
+text = "The second system beats asking at random easily. The real rival is the risk list, which is free."
+value = "all.second_system.better_than_random"
+unit = "points"
+above = 0.0

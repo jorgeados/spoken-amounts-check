@@ -1,0 +1,207 @@
+# The units that the reader knows. Frozen with the rules.
+#
+# Each table is one kind, which means: what the unit measures. Two quantities can only be equal, or be a silent
+# error, when they have the same kind.
+#   size      how many base units one unit holds. The base unit of a kind has size 1.
+#   say       spoken names, in any case
+#   write     symbols. The exact case is tried before any other case, because mW is not MW.
+#   prefixes  prefixes that are added to the names and to the symbols ("kilo" gives kilobar and kbar)
+#   powers    true when "square ..." and "cubic ..." exist too
+#   alone     false when the symbol counts only together with a prefix ("5 GB", but not "section 5 B")
+#   zero      only for temperatures: the value that is added before the size is applied
+#   not_before  the word is no unit when one of these words follows ("15 bar stools")
+#
+# When one spelling has several normal meanings, the one that stands higher in this file comes first.
+# Kinds that are written "X per Y" are the same as a unit of kind X, the word "per", and a unit of kind Y.
+
+[options]
+# After "a" or "an" these words are rarely the unit: "a second system", "a bit more", "a ton of work".
+not_after_a = ["second", "bit", "ton", "bar", "gig", "gram", "meg", "kilo", "turn", "degree", "point", "cup", "yard"]
+
+[length]
+meter = { size = 1.0, say = ["meter", "meters", "metre", "metres"], write = ["m"], prefixes = ["kilo", "deci", "centi", "milli", "micro", "nano"], powers = true }
+micron = { size = 1e-6, say = ["micron", "microns"], write = [] }
+inch = { size = 0.0254, say = ["inch", "inches"], write = ["in", "\"", "\u201d", "\u2033"], powers = true }
+foot = { size = 0.3048, say = ["foot", "feet"], write = ["ft", "'", "\u2019", "\u2032"], powers = true }
+yard = { size = 0.9144, say = ["yard", "yards"], write = ["yd", "yds"], powers = true }
+mile = { size = 1609.344, say = ["mile", "miles"], write = ["mi"], powers = true }
+nautical_mile = { size = 1852.0, say = ["nautical mile", "nautical miles"], write = ["nmi"] }
+mil = { size = 0.0000254, say = ["mil", "mils", "thou"], write = [] }
+
+[area]
+square_meter = { size = 1.0, say = [], write = ["sqm"] }
+square_foot = { size = 0.09290304, say = [], write = ["sqft"] }
+acre = { size = 4046.8564224, say = ["acre", "acres"], write = [] }
+hectare = { size = 10000.0, say = ["hectare", "hectares"], write = [] }
+
+[mass]
+gram = { size = 0.001, say = ["gram", "grams"], write = ["g"], prefixes = ["kilo", "milli", "micro"] }
+kilo = { size = 1.0, say = ["kilo", "kilos"], write = ["kgs"] }
+pound = { size = 0.45359237, say = ["pound", "pounds"], write = ["lb", "lbs"] }
+ounce = { size = 0.028349523125, say = ["ounce", "ounces"], write = ["oz"] }
+us_ton = { size = 907.18474, say = ["ton", "tons", "short ton", "short tons"], write = [] }
+tonne = { size = 1000.0, say = ["tonne", "tonnes", "metric ton", "metric tons", "ton", "tons"], write = ["t"] }
+
+[volume]
+liter = { size = 1.0, say = ["liter", "liters", "litre", "litres"], write = ["L", "l"], prefixes = ["centi", "deci", "milli", "micro"] }
+gallon = { size = 3.785411784, say = ["gallon", "gallons"], write = ["gal", "gals"] }
+quart = { size = 0.946352946, say = ["quart", "quarts"], write = ["qt", "qts"] }
+pint = { size = 0.473176473, say = ["pint", "pints"], write = ["pt", "pts"] }
+cup = { size = 0.2365882365, say = ["cup", "cups"], write = [], not_before = ["holder", "holders"] }
+fluid_ounce = { size = 0.0295735295625, say = ["fluid ounce", "fluid ounces", "fl oz", "ounce", "ounces"], write = ["oz"] }
+tablespoon = { size = 0.01478676478125, say = ["tablespoon", "tablespoons"], write = ["tbsp"] }
+teaspoon = { size = 0.00492892159375, say = ["teaspoon", "teaspoons"], write = ["tsp"] }
+cubic_centimeter = { size = 0.001, say = [], write = ["cc", "ccs"] }
+
+[time]
+second = { size = 1.0, say = ["second", "seconds"], write = ["s", "sec", "secs"], prefixes = ["milli", "micro", "nano"] }
+minute = { size = 60.0, say = ["minute", "minutes"], write = ["min", "mins"] }
+hour = { size = 3600.0, say = ["hour", "hours"], write = ["h", "hr", "hrs"] }
+day = { size = 86400.0, say = ["day", "days"], write = [] }
+week = { size = 604800.0, say = ["week", "weeks"], write = ["wk", "wks"] }
+month = { size = 2629800.0, say = ["month", "months"], write = [] }
+year = { size = 31557600.0, say = ["year", "years"], write = ["yr", "yrs"] }
+
+["working time"]
+business_day = { size = 1.0, say = ["business day", "business days", "working day", "working days"], write = [] }
+
+[temperature]
+kelvin = { size = 1.0, say = ["kelvin", "kelvins"], write = [] }
+celsius = { size = 1.0, zero = 273.15, say = ["celsius", "centigrade", "degree celsius", "degrees celsius", "degree centigrade", "degrees centigrade", "degree c", "degrees c"], write = ["\u00b0C", "\u2103", "C"] }
+fahrenheit = { size = 0.5555555555555556, zero = 459.67, say = ["fahrenheit", "degree fahrenheit", "degrees fahrenheit", "degree f", "degrees f"], write = ["\u00b0F", "\u2109", "F"] }
+
+["degrees without a scale"]
+degree = { size = 1.0, say = ["degree", "degrees"], write = ["\u00b0"] }
+
+[pressure]
+pascal = { size = 1.0, say = ["pascal", "pascals"], write = ["Pa"], prefixes = ["hecto", "kilo", "mega", "giga"] }
+bar = { size = 100000.0, say = ["bar", "bars"], write = ["bar"], prefixes = ["milli"], not_before = ["of", "stool", "stools", "code", "codes", "chart", "charts", "graph", "graphs", "tab", "tabs", "exam"] }
+psi = { size = 6894.757293168, say = ["pound per square inch", "pounds per square inch"], write = ["psi", "psig", "psia"] }
+atmosphere = { size = 101325.0, say = ["atmosphere", "atmospheres"], write = ["atm"] }
+millimeter_of_mercury = { size = 133.322387415, say = ["millimeters of mercury", "millimeter of mercury"], write = ["mmHg"] }
+
+["length per time"]
+mph = { size = 0.44704, say = [], write = ["mph"] }
+kph = { size = 0.2777777777777778, say = [], write = ["kph", "kmh", "kmph"] }
+knot = { size = 0.5144444444444445, say = ["knot", "knots"], write = ["kt", "kts"] }
+
+["volume per time"]
+gallon_per_minute = { size = 0.0630901964, say = [], write = ["gpm"] }
+liter_per_minute = { size = 0.016666666666666666, say = [], write = ["lpm"] }
+cubic_foot_per_minute = { size = 0.4719474432, say = [], write = ["cfm"] }
+
+["turns per time"]
+rpm = { size = 0.016666666666666666, say = [], write = ["rpm"] }
+
+[turns]
+turn = { size = 1.0, say = ["revolution", "revolutions", "turn", "turns", "rotation", "rotations"], write = ["rev"] }
+
+[frequency]
+hertz = { size = 1.0, say = ["hertz"], write = ["Hz"], prefixes = ["kilo", "mega", "giga"] }
+
+[data]
+byte = { size = 8.0, say = ["byte", "bytes"], write = ["B"], alone = false, prefixes = ["kilo", "mega", "giga", "tera", "peta", "kibi", "mebi", "gibi", "tebi"] }
+bit = { size = 1.0, say = ["bit", "bits"], write = ["b"], alone = false, prefixes = ["kilo", "mega", "giga", "tera"] }
+gig = { size = 8e9, say = ["gig", "gigs"], write = [] }
+meg = { size = 8e6, say = ["meg", "megs"], write = [] }
+
+["data per time"]
+bit_per_second = { size = 1.0, say = [], write = ["bps"], prefixes = ["kilo", "mega", "giga", "tera"] }
+byte_per_second = { size = 8.0, say = [], write = ["Bps"], prefixes = ["kilo", "mega", "giga"] }
+
+[voltage]
+volt = { size = 1.0, say = ["volt", "volts"], write = ["V"], prefixes = ["kilo", "milli", "micro"] }
+
+[current]
+ampere = { size = 1.0, say = ["amp", "amps", "ampere", "amperes"], write = ["A"], prefixes = ["milli", "micro"] }
+
+[resistance]
+ohm = { size = 1.0, say = ["ohm", "ohms"], write = ["\u03a9"], prefixes = ["kilo", "mega"] }
+kilohm = { size = 1000.0, say = ["kilohm", "kilohms"], write = [] }
+megohm = { size = 1000000.0, say = ["megohm", "megohms"], write = [] }
+
+[capacitance]
+farad = { size = 1.0, say = ["farad", "farads"], write = [], prefixes = ["micro", "nano", "pico"] }
+microfarad = { size = 1e-6, say = [], write = ["\u00b5F", "uF"] }
+nanofarad = { size = 1e-9, say = [], write = ["nF"] }
+picofarad = { size = 1e-12, say = [], write = ["pF"] }
+
+[power]
+watt = { size = 1.0, say = ["watt", "watts"], write = ["W"], prefixes = ["kilo", "mega", "giga", "milli"] }
+horsepower = { size = 745.6998715822702, say = ["horsepower"], write = ["hp"] }
+
+[energy]
+joule = { size = 1.0, say = ["joule", "joules"], write = ["J"], prefixes = ["kilo", "mega"] }
+watt_hour = { size = 3600.0, say = ["watt hour", "watt hours"], write = ["Wh"], prefixes = ["kilo", "mega"] }
+btu = { size = 1055.05585262, say = ["btus"], write = ["BTU"] }
+calorie = { size = 4184.0, say = ["calorie", "calories", "kilocalorie", "kilocalories"], write = ["kcal"] }
+
+[charge]
+amp_hour = { size = 1.0, say = ["amp hour", "amp hours"], write = ["Ah"], prefixes = ["milli"] }
+
+[force]
+newton = { size = 1.0, say = ["newton", "newtons"], write = ["N"], prefixes = ["kilo"] }
+
+[torque]
+newton_meter = { size = 1.0, say = ["newton meter", "newton meters"], write = ["Nm"] }
+foot_pound = { size = 1.3558179483314, say = ["foot pound", "foot pounds"], write = [] }
+
+[loudness]
+decibel = { size = 1.0, say = ["decibel", "decibels"], write = ["dB"] }
+
+["light output"]
+lumen = { size = 1.0, say = ["lumen", "lumens"], write = ["lm"] }
+
+["dots per length"]
+dpi = { size = 1.0, say = ["dots per inch"], write = ["dpi"] }
+
+["frames per time"]
+fps = { size = 1.0, say = ["frames per second"], write = ["fps"] }
+
+[pixels]
+pixel = { size = 1.0, say = ["pixel", "pixels"], write = ["px"], prefixes = ["mega"] }
+
+[share]
+percent = { size = 0.01, say = ["percent", "per cent", "percentage point", "percentage points"], write = ["%", "pct"] }
+basis_point = { size = 0.0001, say = ["basis point", "basis points"], write = ["bps", "bp"] }
+part_per_million = { size = 1e-6, say = ["part per million", "parts per million"], write = ["ppm"] }
+
+# Money. Each currency is a kind of its own.
+["money in US dollars"]
+dollar = { size = 1.0, say = ["dollar", "dollars", "us dollar", "us dollars", "u s dollars", "american dollars", "buck", "bucks"], write = ["$", "US$", "USD"] }
+cent = { size = 0.01, say = ["cent", "cents", "penny", "pennies"], write = ["\u00a2"] }
+
+["money in euros"]
+euro = { size = 1.0, say = ["euro", "euros"], write = ["\u20ac", "EUR"] }
+euro_cent = { size = 0.01, say = ["cent", "cents"], write = [] }
+
+["money in British pounds"]
+pound_sterling = { size = 1.0, say = ["pound", "pounds", "pound sterling", "pounds sterling", "british pounds", "quid"], write = ["\u00a3", "GBP"] }
+british_penny = { size = 0.01, say = ["pence", "penny"], write = [] }
+
+["money in Canadian dollars"]
+canadian_dollar = { size = 1.0, say = ["canadian dollar", "canadian dollars"], write = ["C$", "CA$", "CAD"] }
+
+["money in Australian dollars"]
+australian_dollar = { size = 1.0, say = ["australian dollar", "australian dollars"], write = ["A$", "AU$", "AUD"] }
+
+["money in yen"]
+yen = { size = 1.0, say = ["yen", "japanese yen"], write = ["\u00a5", "JPY"] }
+
+["money in rupees"]
+rupee = { size = 1.0, say = ["rupee", "rupees", "indian rupees"], write = ["\u20b9", "INR"] }
+
+["money in Swiss francs"]
+swiss_franc = { size = 1.0, say = ["swiss franc", "swiss francs"], write = ["CHF"] }
+
+# Counted things. Each noun is a kind of its own, so 15 pallets are never 15 boxes. [singular, plural]
+# The singular counts only after 1 or with a hyphen ("a 15-page report"), because "step 4 set" is no quantity.
+[counted]
+nouns = [["pallet", "pallets"], ["box", "boxes"], ["carton", "cartons"], ["case", "cases"], ["crate", "crates"],
+         ["container", "containers"], ["package", "packages"], ["pack", "packs"], ["bag", "bags"], ["bottle", "bottles"],
+         ["can", "cans"], ["drum", "drums"], ["barrel", "barrels"], ["roll", "rolls"], ["sheet", "sheets"],
+         ["page", "pages"], ["copy", "copies"], ["piece", "pieces"], ["item", "items"], ["unit", "units"],
+         ["set", "sets"], ["pair", "pairs"], ["bundle", "bundles"], ["tray", "trays"], ["kit", "kits"],
+         ["seat", "seats"], ["license", "licenses"], ["ticket", "tickets"], ["share", "shares"], ["credit", "credits"],
+         ["core", "cores"], ["node", "nodes"], ["server", "servers"], ["laptop", "laptops"], ["monitor", "monitors"],
+         ["person", "people"], ["employee", "employees"], ["guest", "guests"], ["student", "students"], ["user", "users"]]

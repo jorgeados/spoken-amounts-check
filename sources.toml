@@ -1,0 +1,184 @@
+# What step 1 reads. Nothing here has been fetched yet. The data gate shows each source and waits for a typed yes.
+#
+# git_blob is the checksum that both public listings print for a file (SHA-1 of "blob <size>\0" and the content).
+# It was read from the listings on 24 Dec 2026, without opening a file. The gate refuses a file that differs.
+#
+# The older copy holds 17 systems. By checksum, 12 of them are byte for byte the files of the main folder and 2 are
+# the files of the folder "paper_predictions". So only the other 3 are listed here.
+
+[[source]]
+name = "voice-code-bench"
+what = "VoiceCodeBench, text files only: the spoken texts and the transcripts of 25 speech systems"
+page = "https://huggingface.co/datasets/besimple-ai/voice-code-bench"
+version = "8edfa398aa5575816d940793e4e2b8c6430184da"
+download = "https://huggingface.co/datasets/besimple-ai/voice-code-bench/resolve/{version}/{path}"
+licence = "MIT for everything except the audio, which is not fetched"
+licence_url = "https://huggingface.co/datasets/besimple-ai/voice-code-bench/blob/main/LICENSE"
+checked_on = 2026-12-24
+may_republish = true
+
+[[source.file]]
+path = "LICENSE"
+bytes = 2254
+git_blob = "d73bbf7bc46f500dd2d5250e94b46cbd8dfd8a23"
+
+[[source.file]]
+path = "data/metadata.jsonl"
+bytes = 1068651
+git_blob = "d830bb9767ee5e74eaba9eb087a6a02b35c088dd"
+
+[[source.file]]
+path = "baselines/predictions/amazon_transcribe_streaming.json"
+bytes = 715092
+git_blob = "4caceff5e646c20cd0e84fbf00cb07d8e0923d49"
+
+[[source.file]]
+path = "baselines/predictions/assemblyai_universal_3_5_pro.json"
+bytes = 674940
+git_blob = "1886b93533912991a4d954095d93e0fab263e056"
+
+[[source.file]]
+path = "baselines/predictions/assemblyai_universal_3_6_pro_streaming.json"
+bytes = 687180
+git_blob = "91efb95b904aafbc73ecdca0f1c36bf56b145e88"
+
+[[source.file]]
+path = "baselines/predictions/cartesia_ink_2_streaming.json"
+bytes = 718142
+git_blob = "5baeb87806631438daded21ae0a7a978925527b4"
+
+[[source.file]]
+path = "baselines/predictions/deepgram_nova3.json"
+bytes = 768229
+git_blob = "37fcdc99df86e7e5b6bf2f78e0db5e863c62ec1d"
+
+[[source.file]]
+path = "baselines/predictions/deepgram_nova3_streaming.json"
+bytes = 769636
+git_blob = "b0884f396fdda997f214e83d3c0fcff9e4fc6ce9"
+
+[[source.file]]
+path = "baselines/predictions/elevenlabs_scribe_v2.json"
+bytes = 733589
+git_blob = "fc51c9b448a1b217693e2eca424e9e10a003272d"
+
+[[source.file]]
+path = "baselines/predictions/elevenlabs_scribe_v2_realtime_streaming.json"
+bytes = 691291
+git_blob = "c3751a6e6d42122bcc8698a63c6e0940cf08ca7c"
+
+[[source.file]]
+path = "baselines/predictions/google_cloud_chirp_3.json"
+bytes = 682706
+git_blob = "cdb358a9b27f7ade8f9efb7a9ac414057eec28a4"
+
+[[source.file]]
+path = "baselines/predictions/google_cloud_chirp_3_streaming.json"
+bytes = 689742
+git_blob = "64a75b61f12716aed9535e7e27ec0ebfbd8dc074"
+
+[[source.file]]
+path = "baselines/predictions/inworld_stt_1.json"
+bytes = 803927
+git_blob = "bae410672a4c73032dfea89d7406b2968b00718a"
+
+[[source.file]]
+path = "baselines/predictions/inworld_stt_1_streaming.json"
+bytes = 570696
+git_blob = "ef980c3848ee0c9494fcf271a7b9e39a8c2a0903"
+
+[[source.file]]
+path = "baselines/predictions/meta_muse_voice_transcribe_1_0.json"
+bytes = 725212
+git_blob = "8b363bcd2cf86dabf617229e097c10a99450afb9"
+
+[[source.file]]
+path = "baselines/predictions/meta_muse_voice_transcribe_1_0_streaming.json"
+bytes = 726226
+git_blob = "044477cb9cfae735a184f7c567381b0977c4244e"
+
+[[source.file]]
+path = "baselines/predictions/mistral_voxtral_mini_transcribe_2.json"
+bytes = 693735
+git_blob = "aa153400b6d8ad5479910cd5ac0050d05ea35884"
+
+[[source.file]]
+path = "baselines/predictions/mistral_voxtral_mini_transcribe_realtime_streaming.json"
+bytes = 698440
+git_blob = "f6255adcf769d7ed564433fa2a4232a064f1866c"
+
+[[source.file]]
+path = "baselines/predictions/modal_inkling.json"
+bytes = 685510
+git_blob = "2b8b7ddd5eca78767cd24217e3ecd3617ea705f6"
+
+[[source.file]]
+path = "baselines/predictions/modal_nvidia_parakeet_tdt_0_6b_v3.json"
+bytes = 710519
+git_blob = "2967320f8125aed32b77d935c084c6a2a4345856"
+
+[[source.file]]
+path = "baselines/predictions/openai_gpt_live_transcribe_streaming.json"
+bytes = 759969
+git_blob = "57d54efdbc4c722fa29ab19112916463d1e3bd27"
+
+[[source.file]]
+path = "baselines/predictions/openai_gpt_transcribe.json"
+bytes = 704370
+git_blob = "7586796c8ccd58a712823804156134eadc04804e"
+
+[[source.file]]
+path = "baselines/predictions/whisper_large_v3.json"
+bytes = 698082
+git_blob = "94f37c815bb045074bf8620ca24e40e0744bfd2c"
+
+[[source.file]]
+path = "baselines/predictions/xai_grok_voice_transcribe_2_0.json"
+bytes = 706736
+git_blob = "f99f96d4951c2348d2c7084000936f9b5b9baa00"
+
+[[source.file]]
+path = "baselines/predictions/xai_grok_voice_transcribe_2_0_streaming.json"
+bytes = 713634
+git_blob = "5258112ed68c7250982c903303d3ab024ff683b5"
+
+[[source.file]]
+path = "baselines/paper_predictions/assemblyai_universal_3_pro.json"
+bytes = 683890
+git_blob = "c6d2b65315a849915e6f3d818949a2464dda0279"
+
+[[source.file]]
+path = "baselines/paper_predictions/assemblyai_universal_3_pro_streaming.json"
+bytes = 704183
+git_blob = "f9de8f75b90c895fd367fc124bfee1f7a8940147"
+
+[[source]]
+name = "voice-code-bench-older-copy"
+what = "An older copy of VoiceCodeBench: the transcripts of 3 speech systems that the main copy no longer has"
+page = "https://github.com/openbenchmarks-labs/voice-code-bench"
+version = "ee178c2b47b221de3f159719dbaea3fbd06159c3"
+download = "https://raw.githubusercontent.com/openbenchmarks-labs/voice-code-bench/{version}/{path}"
+licence = "MIT"
+licence_url = "https://github.com/openbenchmarks-labs/voice-code-bench/blob/main/LICENSE"
+checked_on = 2026-12-24
+may_republish = true
+
+[[source.file]]
+path = "LICENSE"
+bytes = 1068
+git_blob = "604de9d4343b909126eaf83a284eff38922bbf3a"
+
+[[source.file]]
+path = "baselines/predictions/modal_meta_omniasr_llm_unlimited_7b_v2.json"
+bytes = 737082
+git_blob = "b38cee54387699222399b80fa35a470f14e7652c"
+
+[[source.file]]
+path = "baselines/predictions/openai_gpt_4o_transcribe.json"
+bytes = 678244
+git_blob = "41ff36d1fc74db6a330584802e6b70d8aa9d6267"
+
+[[source.file]]
+path = "baselines/predictions/openai_gpt_realtime_whisper_streaming.json"
+bytes = 738910
+git_blob = "41ff1bbee2489ef5f450bb050685dccc5026997a"

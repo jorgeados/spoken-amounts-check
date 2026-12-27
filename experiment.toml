@@ -1,0 +1,16 @@
+# The open decisions. An unknown key or an unknown option stops the program.
+
+[decisions]
+# May the page name the companies whose systems were wrong? This changes no number.
+# Options: "pooled", "named"
+company_names = "pooled"
+
+# When does a wrong size count as an error? Rule B2 of SCORING.md. Decide before the freeze, because it changes the
+# numbers. It is frozen with the rules. The results always hold both options.
+# Options: "half_percent": a difference of at most 0.5% is no error (the rule we started with)
+#          "every_digit":  in the same unit every digit counts. 0.5% is allowed only after a conversion
+size_rule = "half_percent"
+
+[show]
+# With these keys the page shows all options side by side.
+side_by_side = ["company_names", "size_rule"]

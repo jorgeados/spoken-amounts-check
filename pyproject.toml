@@ -1,0 +1,30 @@
+[project]
+name = "speech-units-check"
+version = "0.1.0"
+description = "Counts how often a wrong amount in a speech transcript still looks right, and tests checks that catch it"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = []  # the program needs only the standard library
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "mypy==2.5.0", "ruff==0.17.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+cache-dir = "~/.cache/speech-units-check/ruff"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "C4", "PIE"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # units and quotation marks are meant as they are
+
+[tool.mypy]
+strict = true
+packages = ["speechunits"]
+cache_dir = "~/.cache/speech-units-check/mypy"

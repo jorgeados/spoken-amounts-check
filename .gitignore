@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env*
+# data and runs live outside the project, and must never get in by accident
+data/
+runs/
+# working notes
+PROGRESS.md
+SPOT-CHECK.md

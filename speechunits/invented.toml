@@ -1,0 +1,275 @@
+# Invented material for the demo and the tests. Nobody said these sentences, and no speech system wrote them.
+# No number that comes from this file says anything about a real speech system.
+#
+# right   correct spellings that an invented system may write
+# wrong   planted errors: the text, the label that the scorer must give, and the factor. "small" marks an error below
+#         0.5%: it is kept under the size rule half_percent, and silent under every_digit
+# scene   the sentence around the quantity. Without a scene, a sentence for the type is taken
+
+names = ["Dana", "Luis", "Priya", "Tom", "Mei", "Omar", "Ruth", "Ivan", "Clara", "Sam"]
+openings = [
+  "Hi, this is {name} from the north warehouse.",
+  "Good morning, {name} here with an update for the team.",
+  "Hello, I am calling about order number {number}.",
+  "This is {name}. Case number {number} is still open.",
+  "Hi team, a short note before the meeting.",
+]
+closings = [
+  "Please call me back before noon.",
+  "Send the confirmation to the usual address.",
+  "That is all for now, thank you.",
+  "The ticket number is {number}.",
+]
+# The words around a quantity that an invented system may get wrong.
+[confusions]
+please = "peas"
+before = "be for"
+order = "older"
+needs = "knees"
+back = "bag"
+delivery = "the livery"
+window = "widow"
+deposit = "the posit"
+warehouse = "where house"
+line = "lime"
+
+[scenes]
+money = ["The refund comes to {q}.", "They billed us {q} for the last delivery.", "Please add a late fee of {q} to the account.", "The deposit is {q} for the hall.", "The quote came back at {q} before tax."]
+percentage = ["Apply a discount of {q} to the next order.", "The failure rate went up by {q} last month.", "We agreed on a commission of {q} for this deal."]
+
+[[quantity]]
+type = "money"
+said = "eight dollars and twenty eight cents"
+written = "$8.28"
+right = ["$8.28", "8 dollars and 28 cents"]
+wrong = [["$828", "silent", 100], ["$8.20", "silent", 0.990338], ["8.28", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "fifteen dollars"
+written = "$15.00"
+right = ["$15", "15 dollars", "fifteen dollars"]
+wrong = [["$50", "silent", 3.33333], ["15", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "fifty dollars"
+written = "$50.00"
+right = ["$50", "fifty dollars"]
+wrong = [["$15", "silent", 0.3], ["$50,000", "silent", 1000], ["50", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "one thousand two hundred fifty dollars"
+written = "$1,250.00"
+right = ["$1,250", "$1250", "1,250 dollars"]
+wrong = [["$12.50", "silent", 0.01], ["$1,215", "silent", 0.972], ["$1,254", "small", 1.0032], ["1250", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "nineteen dollars and ninety nine cents"
+written = "$19.99"
+right = ["$19.99", "19 dollars and 99 cents"]
+wrong = [["$90.99", "silent", 4.551776], ["$1999", "silent", 100], ["19.99", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "two hundred eighteen dollars and forty cents"
+written = "$218.40"
+right = ["$218.40", "218 dollars and 40 cents"]
+wrong = [["$280.40", "silent", 1.283883], ["$218", "small", 0.998168], ["218.40", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "thirteen thousand dollars"
+written = "$13,000"
+right = ["$13,000", "13 thousand dollars"]
+wrong = [["$30,000", "silent", 2.307692], ["$13", "silent", 0.001], ["$13,050", "small", 1.003846], ["13,000", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "seventy five dollars"
+written = "$75.00"
+right = ["$75", "75 dollars"]
+wrong = [["$7.50", "silent", 0.1], ["75", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "four hundred sixty dollars"
+written = "$460.00"
+right = ["$460", "four hundred and sixty dollars"]
+wrong = [["$416", "silent", 0.904348], ["460", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "ninety cents"
+written = "$0.90"
+right = ["$0.90", "90 cents"]
+wrong = [["19 cents", "silent", 0.211111], ["$90", "silent", 100]]
+
+[[quantity]]
+type = "money"
+said = "one point two million dollars"
+written = "$1,200,000"
+right = ["$1.2 million", "1.2 million dollars"]
+wrong = [["$1.2 billion", "silent", 1000], ["1.2 million", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "six hundred forty dollars and fifty cents"
+written = "$640.50"
+right = ["$640.50", "640 dollars and 50 cents"]
+wrong = [["$614.50", "silent", 0.959407], ["$64,050", "silent", 100], ["640.50", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "four thousand three hundred ten dollars and sixteen cents"
+written = "$4,310.16"
+right = ["$4,310.16", "$4310.16", "4,310 dollars and 16 cents"]
+wrong = [["$4,310.60", "small", 1.000102], ["$4,301.16", "small", 0.997912], ["$431,016", "silent", 100], ["4310.16", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "eighteen thousand two hundred five dollars and forty cents"
+written = "$18,205.40"
+right = ["$18,205.40", "$18205.40"]
+wrong = [["$80,205.40", "silent", 4.405583], ["$18,250.40", "small", 1.002472], ["$18,205.14", "small", 0.999986], ["18,205.40", "visible"]]
+
+[[quantity]]
+type = "money"
+said = "nine hundred sixteen dollars and thirteen cents"
+written = "$916.13"
+right = ["$916.13", "916 dollars and 13 cents"]
+wrong = [["$916.30", "small", 1.000186], ["$960.13", "silent", 1.048028], ["916.13", "visible"]]
+
+[[quantity]]
+type = "percentage"
+said = "fifteen percent"
+written = "15%"
+right = ["15%", "15 percent"]
+wrong = [["50%", "silent", 3.33333], ["15 cents", "visible"], ["15", "visible"]]
+
+[[quantity]]
+type = "percentage"
+said = "two point five percent"
+written = "2.5%"
+right = ["2.5%", "2.5 percent"]
+wrong = [["25%", "silent", 10], ["2.5", "visible"]]
+
+[[quantity]]
+type = "percentage"
+said = "thirty percent"
+written = "30%"
+right = ["30%", "thirty percent"]
+wrong = [["13%", "silent", 0.433333], ["30", "visible"]]
+
+[[quantity]]
+type = "percentage"
+said = "zero point seven percent"
+written = "0.7%"
+right = ["0.7%", "0.7 percent"]
+wrong = [["7%", "silent", 10], ["0.7", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "Set the pressure to {q} for the test."
+said = "fifteen bar"
+written = "15 bar"
+right = ["15 bar", "fifteen bar"]
+wrong = [["50 bar", "silent", 3.33333], ["15 bars of", "visible"], ["15", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The gap between the plates is {q} at most."
+said = "forty micrometers"
+written = "40 µm"
+right = ["40 micrometers", "40 microns"]
+wrong = [["40 millimeters", "silent", 1000], ["14 micrometers", "silent", 0.35], ["40", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The new laptop needs {q} of memory."
+said = "seventy two gigabytes"
+written = "72 GB"
+right = ["72 GB", "72GB", "72 gigabytes"]
+wrong = [["72 gigabits", "silent", 0.125], ["72", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "Add {q} of water to the tank."
+said = "two point five liters"
+written = "2.5 L"
+right = ["2.5 liters", "2.5 L"]
+wrong = [["25 liters", "silent", 10], ["2.5", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "Keep the server room at {q} overnight."
+said = "sixty eight degrees Fahrenheit"
+written = "68°F"
+right = ["68 degrees Fahrenheit", "68°F"]
+wrong = [["60 degrees Fahrenheit", "silent", 0.882353], ["68 degrees", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The crate weighs {q} when it is full."
+said = "forty eight pounds"
+written = "48 lb"
+right = ["48 pounds", "48 lbs"]
+wrong = [["40 pounds", "silent", 0.833333], ["£48", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The maintenance window lasts {q} on Sunday."
+said = "ninety minutes"
+written = "90 min"
+right = ["90 minutes", "ninety minutes"]
+wrong = [["19 minutes", "silent", 0.211111], ["90", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The new line runs at {q} in both directions."
+said = "one hundred megabits per second"
+written = "100 Mbps"
+right = ["100 megabits per second", "100 Mbps"]
+wrong = [["100 megabytes per second", "silent", 8], ["100 megabits", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "Move {q} to dock four before the truck leaves."
+said = "thirteen pallets"
+written = "13 pallets"
+right = ["13 pallets", "thirteen pallets"]
+wrong = [["30 pallets", "silent", 2.307692], ["13 ballots", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The permit is valid for {q} from today."
+said = "fourteen days"
+written = "14 days"
+right = ["14 days", "fourteen days"]
+wrong = [["40 days", "silent", 2.857143], ["14", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "The motor needs {q} to start."
+said = "one hundred twenty volts"
+written = "120 V"
+right = ["120 volts", "120V", "1 20 volts"]
+wrong = [["20 volts", "silent", 0.166667], ["120", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "Drill a {q} hole in the bracket."
+said = "three eighths inch"
+written = "3/8 in"
+right = ["3/8 inch", "three-eighths inch"]
+wrong = [["3.8 inch", "silent", 10.13333], ["3/8", "visible"]]
+
+[[quantity]]
+type = "measurement"
+scene = "Hold the oven between {q} for an hour."
+said = "one hundred to one hundred fifty degrees Celsius"
+written = "100-150°C"
+right = ["100 to 150 degrees Celsius", "100-150°C"]
+wrong = [["100 to 115 degrees Celsius", "silent", 0.766667], ["150 degrees Celsius", "visible"]]

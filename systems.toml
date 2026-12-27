@@ -1,0 +1,145 @@
+# The speech systems of step 1. Frozen with the rules.
+#
+# company  the maker of the model, not the service that hosts it. A second system always comes from another company.
+# group    "main": the 23 files of the main folder. "extra": five more released systems, two from the folder of the
+#          paper and three from an older copy of the same benchmark.
+
+[[system]]
+id = "amazon_transcribe_streaming"
+company = "Amazon"
+group = "main"
+
+[[system]]
+id = "assemblyai_universal_3_5_pro"
+company = "AssemblyAI"
+group = "main"
+
+[[system]]
+id = "assemblyai_universal_3_6_pro_streaming"
+company = "AssemblyAI"
+group = "main"
+
+[[system]]
+id = "cartesia_ink_2_streaming"
+company = "Cartesia"
+group = "main"
+
+[[system]]
+id = "deepgram_nova3"
+company = "Deepgram"
+group = "main"
+
+[[system]]
+id = "deepgram_nova3_streaming"
+company = "Deepgram"
+group = "main"
+
+[[system]]
+id = "elevenlabs_scribe_v2"
+company = "ElevenLabs"
+group = "main"
+
+[[system]]
+id = "elevenlabs_scribe_v2_realtime_streaming"
+company = "ElevenLabs"
+group = "main"
+
+[[system]]
+id = "google_cloud_chirp_3"
+company = "Google"
+group = "main"
+
+[[system]]
+id = "google_cloud_chirp_3_streaming"
+company = "Google"
+group = "main"
+
+[[system]]
+id = "inworld_stt_1"
+company = "Inworld"
+group = "main"
+
+[[system]]
+id = "inworld_stt_1_streaming"
+company = "Inworld"
+group = "main"
+
+[[system]]
+id = "meta_muse_voice_transcribe_1_0"
+company = "Meta"
+group = "main"
+
+[[system]]
+id = "meta_muse_voice_transcribe_1_0_streaming"
+company = "Meta"
+group = "main"
+
+[[system]]
+id = "mistral_voxtral_mini_transcribe_2"
+company = "Mistral"
+group = "main"
+
+[[system]]
+id = "mistral_voxtral_mini_transcribe_realtime_streaming"
+company = "Mistral"
+group = "main"
+
+[[system]]
+id = "modal_inkling"
+company = "Thinking Machines Lab"
+group = "main"
+
+[[system]]
+id = "modal_nvidia_parakeet_tdt_0_6b_v3"
+company = "NVIDIA"
+group = "main"
+
+[[system]]
+id = "openai_gpt_live_transcribe_streaming"
+company = "OpenAI"
+group = "main"
+
+[[system]]
+id = "openai_gpt_transcribe"
+company = "OpenAI"
+group = "main"
+
+[[system]]
+id = "whisper_large_v3"
+company = "OpenAI"
+group = "main"
+
+[[system]]
+id = "xai_grok_voice_transcribe_2_0"
+company = "xAI"
+group = "main"
+
+[[system]]
+id = "xai_grok_voice_transcribe_2_0_streaming"
+company = "xAI"
+group = "main"
+
+[[system]]
+id = "assemblyai_universal_3_pro"
+company = "AssemblyAI"
+group = "extra"
+
+[[system]]
+id = "assemblyai_universal_3_pro_streaming"
+company = "AssemblyAI"
+group = "extra"
+
+[[system]]
+id = "modal_meta_omniasr_llm_unlimited_7b_v2"
+company = "Meta"
+group = "extra"
+
+[[system]]
+id = "openai_gpt_4o_transcribe"
+company = "OpenAI"
+group = "extra"
+
+[[system]]
+id = "openai_gpt_realtime_whisper_streaming"
+company = "OpenAI"
+group = "extra"
